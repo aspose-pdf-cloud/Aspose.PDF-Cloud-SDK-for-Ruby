@@ -70,6 +70,9 @@ module AsposePdfCloud
     # Gets or sets Html fragment.
     attr_accessor :html_fragment
 
+    # Gets or sets MD format fragment.
+    attr_accessor :md_fragment
+
     # Gets or sets ImageFragment list.
     attr_accessor :images
 
@@ -92,6 +95,7 @@ module AsposePdfCloud
         :'row_span' => :'RowSpan',
         :'width' => :'Width',
         :'html_fragment' => :'HtmlFragment',
+        :'md_fragment' => :'MDFragment',
         :'images' => :'Images'
       }
     end
@@ -114,6 +118,7 @@ module AsposePdfCloud
         :'row_span' => :'Integer',
         :'width' => :'Float',
         :'html_fragment' => :'String',
+        :'md_fragment' => :'String',
         :'images' => :'Array<ImageFragment>'
       }
     end
@@ -188,6 +193,10 @@ module AsposePdfCloud
         self.html_fragment = attributes[:'HtmlFragment']
       end
 
+      if attributes.has_key?(:'MDFragment')
+        self.md_fragment = attributes[:'MDFragment']
+      end
+
       if attributes.has_key?(:'Images')
         if (value = attributes[:'Images']).is_a?(Array)
           self.images = value
@@ -229,6 +238,7 @@ module AsposePdfCloud
           row_span == o.row_span &&
           width == o.width &&
           html_fragment == o.html_fragment &&
+          md_fragment == o.md_fragment &&
           images == o.images
     end
 
@@ -241,7 +251,7 @@ module AsposePdfCloud
     # Calculates hash code according to all attributes.
     # @return [Fixnum] Hash code
     def hash
-      [is_no_border, margin, border, background_color, background_image_file, background_image_storage_file, alignment, default_cell_text_state, paragraphs, is_word_wrapped, vertical_alignment, col_span, row_span, width, html_fragment, images].hash
+      [is_no_border, margin, border, background_color, background_image_file, background_image_storage_file, alignment, default_cell_text_state, paragraphs, is_word_wrapped, vertical_alignment, col_span, row_span, width, html_fragment, md_fragment, images].hash
     end
 
     # Builds the object from hash
