@@ -11740,8 +11740,8 @@ module AsposePdfCloud
         fail ArgumentError, "Missing the required parameter 'type' when calling PdfApi.get_pdf_in_storage_to_pdf_a"
       end
       # verify enum value
-      if @api_client.config.client_side_validation && !['PDFA1A', 'PDFA1B', 'PDFA3A', 'PDFA3B'].include?(type)
-        fail ArgumentError, "invalid value for 'type', must be one of PDFA1A, PDFA1B, PDFA3A, PDFA3B"
+      if @api_client.config.client_side_validation && !['PDFA1A', 'PDFA1B', 'PDFA2A', 'PDFA2B', 'PDFA2U', 'PDFA3A', 'PDFA3B', 'PDFA3U', 'PDFA4', 'PDFA4E', 'PDFA4F'].include?(type)
+        fail ArgumentError, "invalid value for 'type', must be one of PDFA1A, PDFA1B, PDFA2A, PDFA2B, PDFA2U, PDFA3A, PDFA3B, PDFA3U, PDFA4, PDFA4E, PDFA4F"
       end
       # resource path
       local_var_path = "/pdf/{name}/convert/pdfa".sub('{' + 'name' + '}', name.to_s)
@@ -26304,8 +26304,8 @@ module AsposePdfCloud
         fail ArgumentError, "Missing the required parameter 'type' when calling PdfApi.put_pdf_in_request_to_pdf_a"
       end
       # verify enum value
-      if @api_client.config.client_side_validation && !['PDFA1A', 'PDFA1B', 'PDFA3A', 'PDFA3B'].include?(type)
-        fail ArgumentError, "invalid value for 'type', must be one of PDFA1A, PDFA1B, PDFA3A, PDFA3B"
+      if @api_client.config.client_side_validation && !['PDFA1A', 'PDFA1B', 'PDFA2A', 'PDFA2B', 'PDFA2U', 'PDFA3A', 'PDFA3B', 'PDFA3U', 'PDFA4', 'PDFA4E', 'PDFA4F'].include?(type)
+        fail ArgumentError, "invalid value for 'type', must be one of PDFA1A, PDFA1B, PDFA2A, PDFA2B, PDFA2U, PDFA3A, PDFA3B, PDFA3U, PDFA4, PDFA4E, PDFA4F"
       end
       # resource path
       local_var_path = "/pdf/convert/pdfa"
@@ -27637,8 +27637,8 @@ module AsposePdfCloud
         fail ArgumentError, "Missing the required parameter 'type' when calling PdfApi.put_pdf_in_storage_to_pdf_a"
       end
       # verify enum value
-      if @api_client.config.client_side_validation && !['PDFA1A', 'PDFA1B', 'PDFA3A', 'PDFA3B'].include?(type)
-        fail ArgumentError, "invalid value for 'type', must be one of PDFA1A, PDFA1B, PDFA3A, PDFA3B"
+      if @api_client.config.client_side_validation && !['PDFA1A', 'PDFA1B', 'PDFA2A', 'PDFA2B', 'PDFA2U', 'PDFA3A', 'PDFA3B', 'PDFA3U', 'PDFA4', 'PDFA4E', 'PDFA4F'].include?(type)
+        fail ArgumentError, "invalid value for 'type', must be one of PDFA1A, PDFA1B, PDFA2A, PDFA2B, PDFA2U, PDFA3A, PDFA3B, PDFA3U, PDFA4, PDFA4E, PDFA4F"
       end
       # resource path
       local_var_path = "/pdf/{name}/convert/pdfa".sub('{' + 'name' + '}', name.to_s)
