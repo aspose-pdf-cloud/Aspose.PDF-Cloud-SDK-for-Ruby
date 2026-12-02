@@ -27,8 +27,15 @@ module AsposePdfCloud
     
     PDFA1_A = "PDFA1A".freeze
     PDFA1_B = "PDFA1B".freeze
+    PDFA2_A = "PDFA2A".freeze
+    PDFA2_B = "PDFA2B".freeze
+    PDFA2_U = "PDFA2U".freeze
     PDFA3_A = "PDFA3A".freeze
     PDFA3_B = "PDFA3B".freeze
+    PDFA3_U = "PDFA3U".freeze
+    PDFA4 = "PDFA4".freeze
+    PDFA4_E = "PDFA4E".freeze
+    PDFA4_F = "PDFA4F".freeze
 
     # Builds the enum from string
     # @param [String] The enum value in the form of the string

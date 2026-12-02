@@ -19,6 +19,7 @@ Name | Type | Description | Notes
 **row_span** | **Integer** | Gets or sets the row span. | [optional] 
 **width** | **Float** | Gets or sets the column width. | [optional] 
 **html_fragment** | **String** | Gets or sets Html fragment. | [optional] 
+**md_fragment** | **String** | Gets or sets MD format fragment. | [optional] 
 **images** | [**Array&lt;ImageFragment&gt;**](ImageFragment.md) | Gets or sets ImageFragment list. | [optional] 
 
 
